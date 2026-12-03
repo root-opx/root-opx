@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 120" width="860" height="120" role="img" aria-label="A flat green signal line on a black strip with a single pulse travelling across it, captioned 'no signal'.">
+  <title>no signal</title>
+  <style>
+    text {
+      font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", Menlo, "Courier New", monospace;
+      font-size: 12px;
+      fill: #1d9a45;
+    }
+    /* The pulse sits mid-line by default (transform attribute below);
+       the animation only takes over where animations run. */
+    .pulse { animation: sweep 7s linear infinite; }
+    @keyframes sweep {
+      from { transform: translate(-80px, 60px); }
+      to   { transform: translate(880px, 60px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none; }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="860" height="120" rx="8" ry="8"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="860" height="120" fill="#050a06"/>
+    <line x1="0" y1="60" x2="860" y2="60" stroke="#1d9a45" stroke-width="1"/>
+    <g class="pulse" transform="translate(398 60)">
+      <rect x="18" y="-2" width="28" height="4" fill="#050a06"/>
+      <path d="M0 0 H20 L26 -18 L34 22 L40 -8 L44 0 H64" fill="none" stroke="#39ff6a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="24" y="100">no signal</text>
+    <text x="836" y="100" text-anchor="end">zerogod</text>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="119" rx="8" ry="8" fill="none" stroke="#0d1a10"/>
+</svg>
